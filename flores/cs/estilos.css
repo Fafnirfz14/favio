@@ -1,0 +1,99 @@
+* {
+    margin: 0%;
+    padding: 0;
+    box-sizing: border-box;
+    color: black;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+body,
+html {
+    height: 100%;
+    width: 100%;
+    margin: 0;
+    overflow: hidden;
+    z-index: 1;
+}
+
+a {
+    text-decoration: none;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 7vh;
+}
+
+section {
+    position: relative;
+    height: 100%;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #FADADD;
+    overflow: hidden;
+    z-index: 1;
+}
+
+.container {
+    height: auto;
+    min-height: 70%;
+    border: 2px solid black;
+    width: 33%;
+    padding-bottom: 20px;
+    /* Para que quede espacio extra abajo */
+}
+
+.image-box {
+    width: 100%;
+    height: auto;
+}
+
+.actual-image,
+.text-one,
+.yes-no {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.actual-image {
+    height: 80%;
+
+}
+
+.actual-image2 {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.corazon {
+    height: auto;
+    width: 75%;
+    max-width: 280px;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    transform: translate(15px, 45px);
+    /* Mueve a la derecha y abajo */
+    -webkit-mask-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><path d="M50 90 C 20 65, 0 45, 0 25 C 0 10, 15 0, 30 0 C 40 0, 47 5, 50 15 C 53 5, 60 0, 70 0 C 85 0, 100 10, 100 25 C 100 45, 80 65, 50 90 Z"/></svg>');
+    mask-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><path d="M50 90 C 20 65, 0 45, 0 25 C 0 10, 15 0, 30 0 C 40 0, 47 5, 50 15 C 53 5, 60 0, 70 0 C 85 0, 100 10, 100 25 C 100 45, 80 65, 50 90 Z"/></svg>');
+    -webkit-mask-size: 80% 80%;
+    mask-size: 80% 80%;
+    -webkit-mask-repeat: no-repeat;
+    mask-repeat: no-repeat;
+    -webkit-mask-position: center;
+    mask-position: center;
+}
+
+.gif {
+    height: auto;
+    width: 64%;
+    align-items: center;
+    margin-top: 15px;
+}
+
+.text-one {
+    height: 20%;
+    border: 0.5px solid rgba(0, 0, 0, 0.164);
+}
